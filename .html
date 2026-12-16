@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REDX BRASIL ROLEPLAY</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    width: 100%;
+    max-width: 1450px;
+    margin: auto;
+    padding: 22px;
+}
+
+.category {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.category h1 {
+    font-size: 34px;
+    font-weight: 900;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.orange {
+    color: #ff6a00;
+}
+
+.banner {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+    margin: 20px auto;
+}
+
+video {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+    background: #000;
+    margin: 20px auto;
+}
+
+.code-box {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #111;
+    border: 1px solid #ff6a00;
+    border-radius: 12px;
+}
+
+.code-box h2 {
+    color: #ff6a00;
+    margin-bottom: 18px;
+}
+
+.benefit {
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+.code {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ff6a00;
+    letter-spacing: 3px;
+    margin: 22px 0;
+}
+
+button, .discord-btn {
+    display: inline-block;
+    background: #ff6a00;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+button:hover, .discord-btn:hover {
+    background: #d95700;
+    transform: scale(1.04);
+}
+
+.start {
+    font-size: 25px;
+    font-weight: 900;
+    color: #ff6a00;
+    margin: 25px 0;
+}
+
+footer {
+    text-align: center;
+    color: #777;
+    padding: 25px;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<main>
+
+    <!-- REDX BRASIL -->
+    <section class="category">
+        <h1><span class="orange">REDX</span> BRASIL</h1>
+    </section>
+
+
+    <!-- CÓDIGO PROMOCIONAL -->
+    <section class="category">
+        <h1><span class="orange">CÓDIGO</span> PROMOCIONAL</h1>
+
+        <div class="code-box">
+
+            <h2>🎁 RECOMPENSAS EXCLUSIVAS</h2>
+
+            <video autoplay muted loop playsinline controls>
+                <source src="https://files.catbox.moe/zgmgt1.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video>
+
+            <p class="benefit">🚗 Veículo BMW por 3 dias</p>
+            <p class="benefit">💰 R$ 1.000</p>
+            <p class="benefit">💎 5 REDX Coins</p>
+            <p class="benefit">👑 VIP Platina por 3 dias</p>
+
+            <div class="code">34DF7BA6</div>
+
+            <button onclick="copiarCodigo()">
+                COPIAR CÓDIGO (CLIQUE)
+            </button>
+
+            <p class="start">COMEÇE BEM!!!</p>
+
+        </div>
+    </section>
+
+
+    <!-- DISCORD DO JOGO -->
+    <section class="category">
+        <h1><span class="orange">DISCORD</span> DO JOGO</h1>
+
+        <img
+            class="banner"
+            src="https://files.catbox.moe/ptxpxf.png"
+            alt="REDX Brasil Roleplay">
+
+        <a
+            class="discord-btn"
+            href="https://discord.gg/Hg4TwQKFdb"
+            target="_blank">
+            ENTRAR NO DISCORD (ENTRE PARA BAIXAR O JOGO)
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    REDX BRASIL ROLEPLAY © 2026
+</footer>
+
+<script>
+function copiarCodigo() {
+    const codigo = "34DF7BA6";
+
+    if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(codigo)
+            .then(() => alert("Código copiado com sucesso!"))
+            .catch(() => copiarAlternativo(codigo));
+    } else {
+        copiarAlternativo(codigo);
+    }
+}
+
+function copiarAlternativo(codigo) {
+    const campo = document.createElement("textarea");
+    campo.value = codigo;
+    document.body.appendChild(campo);
+    campo.select();
+    document.execCommand("copy");
+    campo.remove();
+    alert("Código copiado com sucesso!");
+}
+</script>
+
+</body>
+</html>
